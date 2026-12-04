@@ -1,0 +1,8 @@
+services:
+  app:
+    image: jensknipper/re-director@sha256:afbb88b7430e839ccb85c8b71dfa2d0624890748a51ad303b347a124ad665f73
+    ports:
+      - "80"
+    volumes:
+      - /data
+    restart: unless-stopped
